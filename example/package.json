@@ -6,7 +6,7 @@
     "build": "npm run js && npm run component"
   },
   "dependencies": {
-    "@bytecodealliance/componentize-js": "^0.14.0",
+    "@bytecodealliance/componentize-js": "^0.19.3",
     "typescript": "^5.6.3"
   }
 }
